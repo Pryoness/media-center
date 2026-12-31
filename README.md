@@ -2,9 +2,9 @@
 
 A guide to television schedules and requests for movies and shows.
 
-## Edition 2
+## Edition 3
 
-Program guide · Channel matching
+Program guide
 
 ## Features
 

@@ -1,5 +1,11 @@
 # Editions
 
+## Media Center · Edition 3
+
+Updated features
+
+- **Program guide** — Organizes show listings by channel and keeps stations recognizable when a listing is incomplete.
+
 ## Media Center · Edition 2
 
 Updated features

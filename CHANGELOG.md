@@ -1,5 +1,12 @@
 # Editions
 
+## Media Center · Edition 4
+
+Updated features
+
+- **Program guide** — Organizes show listings by channel and keeps stations recognizable when a listing is incomplete.
+- **Channel matching** — Uses sample schedules to check that shows appear under the right station.
+
 ## Media Center · Edition 3
 
 Updated features
